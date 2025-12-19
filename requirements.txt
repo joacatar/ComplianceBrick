@@ -1,0 +1,3 @@
+Faker
+pydantic
+llama-index-embeddings-huggingface
